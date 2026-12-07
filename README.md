@@ -77,15 +77,21 @@ Browser -> FastAPI -> curated keyword search / optional semantic retrieval
 .venv\Scripts\python.exe -m pytest -q
 ```
 
-29 automated tests passed in the development environment, including real English image OCR and PDF text extraction, multilingual guide retrieval, invalid file handling, literal highlights and mocked AI/embedding integrations. The OCR test is skipped when Tesseract is missing. JavaScript syntax is checked separately. Native-speaker review, model quality evaluation, full browser/device accessibility testing and production security assessment are outstanding.
+31 automated tests passed in the development environment (29 core tests plus two static-preview tests), including real English image OCR and PDF text extraction, multilingual guide retrieval, invalid file handling, literal highlights and mocked AI/embedding integrations. The OCR test is skipped when Tesseract is missing. JavaScript syntax is checked separately. Native-speaker review, model quality evaluation, full browser/device accessibility testing and production security assessment are outstanding.
 
 ## Privacy and safety
 
 Run only on loopback for personal testing. Redact sensitive information before sending files or text to the server. The app does not intentionally persist document content or questions. Optional AI runs through your configured local Ollama instance; browser speech may use external processing. No automatic submissions, payments, account logins, eligibility determinations or medical diagnoses. The model can hallucinate, OCR can misread and translations can be inaccurate. Always use the linked official source and original document for important decisions. In an emergency use official emergency services directly rather than this assistant.
 
+## Public guide preview (GitHub Pages)
+
+A separate static preview can be generated with `python scripts/build_public_preview.py public-preview`. It retains the four-language UI, accessibility settings and ten source-linked guides with browser-local keyword search. It deliberately disables file upload, speech input and live AI/translation; read-aloud uses locally available voices only. It is not the full local application.
+
+To publish the preview, select **Settings → Pages → Source: GitHub Actions**, then open **Actions → Publish public guide preview → Run workflow**. The repository's Pages URL will be shown after a successful deployment. The workflow is manual to avoid deploying without the maintainer's choice.
+
 ## Public deployment
 
-Not deployed. GitHub Pages alone cannot run the Python backend. Before any public launch, add authentication or abuse controls where appropriate, request/resource limits, isolation for untrusted files, HTTPS, privacy policy, licensed model hosting, security and accessibility review, and a process for keeping source data current. Do not expose the Ollama port publicly. Do not commit private documents or credentials. 
+The full backend is not deployed. GitHub Pages alone cannot run the Python backend. Before any public launch, add authentication or abuse controls where appropriate, request/resource limits, isolation for untrusted files, HTTPS, privacy policy, licensed model hosting, security and accessibility review, and a process for keeping source data current. Do not expose the Ollama port publicly. Do not commit private documents or credentials. 
 
 ## Project structure
 
