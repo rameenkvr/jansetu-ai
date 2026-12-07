@@ -1,0 +1,366 @@
+[
+  {
+    "id": "aadhaar",
+    "source": "UIDAI — Updating data on Aadhaar",
+    "url": "https://uidai.gov.in/en/updating-data-on-aadhaar",
+    "jurisdiction": "India",
+    "source_checked": "2026-12-07",
+    "translation_review": "draft; native-speaker review pending",
+    "keywords": [
+      "aadhaar",
+      "aadhar",
+      "aadhaar address",
+      "address update",
+      "आधार",
+      "പുതുക്കൽ ആധാർ",
+      "ആധാർ",
+      "ஆதார்"
+    ],
+    "answers": {
+      "en": [
+        "Update your Aadhaar address",
+        "Use the official myAadhaar portal to request an address update. Check the accepted proof of address and current requirements on UIDAI before submitting. Do not share Aadhaar numbers or OTPs here."
+      ],
+      "hi": [
+        "आधार का पता बदलें",
+        "पता बदलने के लिए आधिकारिक myAadhaar पोर्टल का उपयोग करें। आवेदन से पहले UIDAI पर मान्य पता प्रमाण और वर्तमान निर्देश देखें। यहाँ आधार नंबर या OTP साझा न करें।"
+      ],
+      "ml": [
+        "ആധാർ വിലാസം മാറ്റുക",
+        "വിലാസം മാറ്റാൻ ഔദ്യോഗിക myAadhaar പോർട്ടൽ ഉപയോഗിക്കുക. അപേക്ഷയ്ക്കു മുമ്പ് UIDAI യിൽ വിലാസ തെളിവും നിലവിലെ നിർദ്ദേശങ്ങളും പരിശോധിക്കുക. ഇവിടെ ആധാർ നമ്പറോ OTP യോ നൽകേണ്ടതില്ല."
+      ],
+      "ta": [
+        "ஆதார் முகவரி மாற்றம்",
+        "முகவரியை மாற்ற அதிகாரப்பூர்வ myAadhaar தளத்தைப் பயன்படுத்தவும். விண்ணப்பிக்கும் முன் UIDAI தளத்தில் முகவரிச் சான்று மற்றும் தற்போதைய வழிமுறைகளைப் பார்க்கவும். ஆதார் எண் அல்லது OTP இங்கு பகிர வேண்டாம்."
+      ]
+    }
+  },
+  {
+    "id": "digilocker",
+    "source": "DigiLocker — Digital documents",
+    "url": "https://www.digilocker.gov.in/",
+    "jurisdiction": "India",
+    "source_checked": "2026-12-07",
+    "translation_review": "draft; native-speaker review pending",
+    "keywords": [
+      "digilocker",
+      "digital locker",
+      "digital documents",
+      "डिजिलॉकर",
+      "डिजिटल दस्तावेज़",
+      "ഡിജിലോക്കർ",
+      "ഡിജിറ്റൽ രേഖ",
+      "டிஜிலாக்கர்",
+      "டிஜிட்டல் ஆவண"
+    ],
+    "answers": {
+      "en": [
+        "Access digital documents",
+        "Open the official DigiLocker site and sign in there. Look for documents from participating issuers. Availability depends on the issuer. Never share your login details with this assistant."
+      ],
+      "hi": [
+        "डिजिटल दस्तावेज़ प्राप्त करें",
+        "आधिकारिक DigiLocker वेबसाइट पर साइन इन करें। संबंधित जारीकर्ता के दस्तावेज़ खोजें। उपलब्धता जारीकर्ता पर निर्भर है। यहाँ लॉगिन जानकारी न दें।"
+      ],
+      "ml": [
+        "ഡിജിറ്റൽ രേഖകൾ നേടുക",
+        "ഔദ്യോഗിക DigiLocker സൈറ്റിൽ പ്രവേശിക്കുക. രേഖകൾ നൽകുന്ന സ്ഥാപനത്തിന്റെ രേഖകൾ കണ്ടെത്തുക. ലഭ്യത സ്ഥാപനത്തെ ആശ്രയിച്ചിരിക്കും. ഇവിടെ ലോഗിൻ വിവരങ്ങൾ നൽകരുത്."
+      ],
+      "ta": [
+        "டிஜிட்டல் ஆவணங்களைப் பெறுதல்",
+        "அதிகாரப்பூர்வ DigiLocker தளத்தில் உள்நுழையவும். ஆவணம் வழங்கும் நிறுவனத்தின் பதிவுகளைத் தேடவும். கிடைக்கும் ஆவணங்கள் நிறுவனத்தைப் பொறுத்தது. உள்நுழைவு விவரங்களை இங்கு பகிர வேண்டாம்."
+      ]
+    }
+  },
+  {
+    "id": "schemes",
+    "source": "myScheme — Find schemes",
+    "url": "https://www.myscheme.gov.in/find-scheme",
+    "jurisdiction": "India",
+    "source_checked": "2026-12-07",
+    "translation_review": "draft; native-speaker review pending",
+    "keywords": [
+      "myscheme",
+      "government scheme",
+      "welfare scheme",
+      "subsidy",
+      "सरकारी योजना",
+      "സർക്കാർ പദ്ധതി",
+      "அரசுத் திட்ட"
+    ],
+    "answers": {
+      "en": [
+        "Find government schemes",
+        "Use myScheme to explore schemes based on your circumstances. Check the scheme details and confirm eligibility, documents and application dates with the responsible department. JanSetu cannot decide eligibility."
+      ],
+      "hi": [
+        "सरकारी योजनाएँ खोजें",
+        "अपनी स्थिति के अनुसार योजनाएँ खोजने के लिए myScheme खोलें। पात्रता, दस्तावेज़ और आवेदन की तारीख संबंधित विभाग से जाँचें। JanSetu पात्रता तय नहीं करता।"
+      ],
+      "ml": [
+        "സർക്കാർ പദ്ധതികൾ കണ്ടെത്തുക",
+        "നിങ്ങളുടെ സാഹചര്യത്തിന് അനുയോജ്യമായ പദ്ധതികൾ myScheme വഴി നോക്കുക. യോഗ്യതയും രേഖകളും അപേക്ഷാ തീയതിയും ബന്ധപ്പെട്ട വകുപ്പിൽ സ്ഥിരീകരിക്കുക. JanSetu യോഗ്യത തീരുമാനിക്കില്ല."
+      ],
+      "ta": [
+        "அரசுத் திட்டங்களைக் கண்டறிதல்",
+        "உங்கள் சூழலுக்கு ஏற்ற திட்டங்களை myScheme மூலம் தேடவும். தகுதி, ஆவணங்கள், விண்ணப்ப தேதிகளை சம்பந்தப்பட்ட துறையிடம் உறுதி செய்யவும். JanSetu தகுதியை முடிவு செய்யாது."
+      ]
+    }
+  },
+  {
+    "id": "life",
+    "source": "Jeevan Pramaan — Digital life certificate",
+    "url": "https://jeevanpramaan.gov.in/v1.0/nextday",
+    "jurisdiction": "India",
+    "source_checked": "2026-12-07",
+    "translation_review": "draft; native-speaker review pending",
+    "keywords": [
+      "jeevan pramaan",
+      "life certificate",
+      "pensioner life",
+      "pension certificate",
+      "जीवन प्रमाण",
+      "पेंशन प्रमाणपत्र",
+      "ലൈഫ് സർട്ടിഫിക്കറ്റ്",
+      "ജീവൻ പ്രമാണം",
+      "உயிர்வாழ் சான்று",
+      "ஜீவன் பிரமாண்"
+    ],
+    "answers": {
+      "en": [
+        "Pensioner life certificate",
+        "Jeevan Pramaan provides digital life certificates for eligible pensioners. Check the official instructions and confirm acceptance and deadlines with your pension-paying authority before using it."
+      ],
+      "hi": [
+        "पेंशनर जीवन प्रमाणपत्र",
+        "Jeevan Pramaan पात्र पेंशनरों को डिजिटल जीवन प्रमाणपत्र की सुविधा देता है। आधिकारिक निर्देश देखें और पेंशन देने वाली संस्था से स्वीकृति व समय सीमा की पुष्टि करें।"
+      ],
+      "ml": [
+        "പെൻഷൻകാർക്കുള്ള ലൈഫ് സർട്ടിഫിക്കറ്റ്",
+        "യോഗ്യരായ പെൻഷൻകാർക്ക് Jeevan Pramaan ഡിജിറ്റൽ ലൈഫ് സർട്ടിഫിക്കറ്റ് നൽകുന്നു. ഔദ്യോഗിക നിർദ്ദേശങ്ങൾ നോക്കുക; സ്വീകരിക്കുന്ന രീതിയും അവസാന തീയതിയും പെൻഷൻ സ്ഥാപനത്തിൽ സ്ഥിരീകരിക്കുക."
+      ],
+      "ta": [
+        "ஓய்வூதியர் வாழ்நாள் சான்றிதழ்",
+        "தகுதியுள்ள ஓய்வூதியர்களுக்கு Jeevan Pramaan டிஜிட்டல் வாழ்நாள் சான்றிதழ் வழங்குகிறது. அதிகாரப்பூர்வ வழிமுறைகளைப் பார்த்து, ஏற்பு மற்றும் காலக்கெடுவை ஓய்வூதியம் வழங்கும் அமைப்பிடம் உறுதி செய்யவும்."
+      ]
+    }
+  },
+  {
+    "id": "fraud",
+    "source": "National Cyber Crime Reporting Portal",
+    "url": "https://cybercrime.gov.in/webform/Crime_NodalGrivanceList.aspx",
+    "jurisdiction": "India",
+    "source_checked": "2026-12-07",
+    "translation_review": "draft; native-speaker review pending",
+    "keywords": [
+      "1930",
+      "financial fraud",
+      "cyber fraud",
+      "scam",
+      "fraud",
+      "धोखाधड़ी",
+      "സൈബർ തട്ടിപ്പ്",
+      "തട്ടിപ്പ്",
+      "மோசடி"
+    ],
+    "answers": {
+      "en": [
+        "Report financial cyber fraud",
+        "If you have lost money to online fraud, call 1930 promptly and contact your bank through official channels. Report through the National Cyber Crime Reporting Portal. Do not wait for an AI answer."
+      ],
+      "hi": [
+        "वित्तीय साइबर धोखाधड़ी की शिकायत",
+        "ऑनलाइन धोखाधड़ी में पैसे गए हों तो तुरंत 1930 पर कॉल करें और बैंक के आधिकारिक माध्यम से संपर्क करें। राष्ट्रीय साइबर अपराध पोर्टल पर शिकायत करें। AI के उत्तर की प्रतीक्षा न करें।"
+      ],
+      "ml": [
+        "സാമ്പത്തിക സൈബർ തട്ടിപ്പ് റിപ്പോർട്ട് ചെയ്യുക",
+        "ഓൺലൈൻ തട്ടിപ്പിൽ പണം നഷ്ടമായെങ്കിൽ ഉടൻ 1930 വിളിക്കുക; ബാങ്കിന്റെ ഔദ്യോഗിക മാർഗത്തിൽ ബന്ധപ്പെടുക. ദേശീയ സൈബർ കുറ്റകൃത്യ പോർട്ടലിൽ പരാതി നൽകുക. AI മറുപടിക്കായി കാത്തിരിക്കരുത്."
+      ],
+      "ta": [
+        "நிதி இணைய மோசடியைப் புகாரளிக்கவும்",
+        "இணைய மோசடியில் பணம் இழந்தால் உடனே 1930 அழைக்கவும்; வங்கியை அதிகாரப்பூர்வ வழியில் தொடர்புகொள்ளவும். தேசிய இணையக் குற்றப் புகார் தளத்தில் புகாரளிக்கவும். AI பதிலுக்காக காத்திருக்க வேண்டாம்."
+      ]
+    }
+  },
+  {
+    "id": "emergency",
+    "source": "Ministry of Home Affairs — ERSS",
+    "url": "https://www.mha.gov.in/emergency-response-support-system-erss",
+    "jurisdiction": "India",
+    "source_checked": "2026-12-07",
+    "translation_review": "draft; native-speaker review pending",
+    "keywords": [
+      "112",
+      "emergency number",
+      "emergency",
+      "ambulance",
+      "fire emergency",
+      "आपातकाल",
+      "एम्बुलेंस",
+      "അടിയന്തര സഹായം",
+      "ആംബുലൻസ്",
+      "அவசர உதவி",
+      "ஆம்புலன்ஸ்"
+    ],
+    "answers": {
+      "en": [
+        "Emergency assistance",
+        "For an emergency in India, call 112 for police, fire or medical emergency assistance. Do not wait for this assistant or use it instead of emergency services."
+      ],
+      "hi": [
+        "आपातकालीन सहायता",
+        "भारत में पुलिस, अग्निशमन या चिकित्सा आपातकाल के लिए 112 पर कॉल करें। इस सहायक के उत्तर की प्रतीक्षा न करें।"
+      ],
+      "ml": [
+        "അടിയന്തര സഹായം",
+        "ഇന്ത്യയിൽ പൊലീസ്, അഗ്നിരക്ഷാ അല്ലെങ്കിൽ മെഡിക്കൽ അടിയന്തര സഹായത്തിന് 112 വിളിക്കുക. ഈ അസിസ്റ്റന്റിന്റെ മറുപടിക്കായി കാത്തിരിക്കരുത്."
+      ],
+      "ta": [
+        "அவசர உதவி",
+        "இந்தியாவில் காவல், தீயணைப்பு அல்லது மருத்துவ அவசர உதவிக்கு 112 அழைக்கவும். இந்த உதவியாளரின் பதிலுக்காக காத்திருக்க வேண்டாம்."
+      ]
+    }
+  },
+  {
+    "id": "font",
+    "source": "Google Android Accessibility Help",
+    "url": "https://support.google.com/accessibility/android/answer/11183305",
+    "jurisdiction": "Android devices",
+    "source_checked": "2026-12-07",
+    "translation_review": "draft; native-speaker review pending",
+    "keywords": [
+      "font size",
+      "text size",
+      "bigger text",
+      "display size",
+      "phone letters",
+      "फ़ॉन्ट",
+      "अक्षर बड़े",
+      "അക്ഷരങ്ങൾ വലുതാക്ക",
+      "ഫോണ്ട്",
+      "எழுத்து அளவு",
+      "எழுத்தை பெரிதாக்க"
+    ],
+    "answers": {
+      "en": [
+        "Make Android text larger",
+        "Open Settings on your Android phone and search for font size or display size. Adjust the slider to a comfortable size. Menu names may differ by phone."
+      ],
+      "hi": [
+        "Android फोन के अक्षर बड़े करें",
+        "फोन की सेटिंग्स खोलें और फ़ॉन्ट आकार या डिस्प्ले आकार खोजें। स्लाइडर से सुविधाजनक आकार चुनें। फोन के अनुसार मेनू अलग हो सकता है।"
+      ],
+      "ml": [
+        "Android ഫോണിലെ അക്ഷരങ്ങൾ വലുതാക്കുക",
+        "ഫോണിലെ Settings തുറന്ന് ഫോണ്ട് വലുപ്പമോ ഡിസ്പ്ലേ വലുപ്പമോ തിരയുക. സ്ലൈഡർ ഉപയോഗിച്ച് സൗകര്യപ്രദമായ വലുപ്പം തിരഞ്ഞെടുക്കുക. മെനു ഫോണിനനുസരിച്ച് മാറാം."
+      ],
+      "ta": [
+        "Android எழுத்தை பெரிதாக்குதல்",
+        "Settings திறந்து எழுத்து அளவு அல்லது காட்சி அளவைத் தேடவும். ஸ்லைடரை மாற்றி வசதியான அளவைத் தேர்வு செய்யவும். தொலைபேசிக்கு ஏற்ப மெனு மாறலாம்."
+      ]
+    }
+  },
+  {
+    "id": "consumer",
+    "source": "National Consumer Helpline",
+    "url": "https://consumerhelpline.gov.in/public/",
+    "jurisdiction": "India",
+    "source_checked": "2026-12-08",
+    "translation_review": "draft; native-speaker review pending",
+    "keywords": [
+      "consumer complaint",
+      "defective product",
+      "refund complaint",
+      "1915",
+      "उपभोक्ता शिकायत",
+      "ഉപഭോക്തൃ പരാതി",
+      "நுகர்வோர் புகார்"
+    ],
+    "answers": {
+      "en": [
+        "Consumer complaints",
+        "Use the National Consumer Helpline portal or call 1915 to register a consumer grievance. Keep the purchase receipt and complaint details."
+      ],
+      "hi": [
+        "उपभोक्ता शिकायत",
+        "राष्ट्रीय उपभोक्ता हेल्पलाइन पोर्टल पर शिकायत दर्ज करें या 1915 पर कॉल करें। खरीद की रसीद और शिकायत का विवरण रखें।"
+      ],
+      "ml": [
+        "ഉപഭോക്തൃ പരാതി",
+        "ദേശീയ ഉപഭോക്തൃ ഹെൽപ്‌ലൈൻ പോർട്ടലിൽ പരാതി നൽകുക അല്ലെങ്കിൽ 1915 വിളിക്കുക. വാങ്ങിയ രസീതും പരാതിയുടെ വിവരങ്ങളും സൂക്ഷിക്കുക."
+      ],
+      "ta": [
+        "நுகர்வோர் புகார்",
+        "தேசிய நுகர்வோர் உதவி மைய இணையதளத்தில் புகார் பதிவு செய்யுங்கள் அல்லது 1915 அழைக்கவும். வாங்கிய ரசீதையும் புகார் விவரங்களையும் வைத்திருங்கள்."
+      ]
+    }
+  },
+  {
+    "id": "utilities",
+    "source": "National Portal of India — Public Utilities",
+    "url": "https://www.india.gov.in/directory/public-utilities",
+    "jurisdiction": "India",
+    "source_checked": "2026-12-08",
+    "translation_review": "draft; native-speaker review pending",
+    "keywords": [
+      "electricity bill",
+      "water bill",
+      "utility bill",
+      "बिजली बिल",
+      "പവർ ബിൽ",
+      "വൈദ്യുതി ബിൽ",
+      "மின்சார கட்டணம்"
+    ],
+    "answers": {
+      "en": [
+        "Find your utility provider",
+        "Use the public utilities directory to find the appropriate state or local provider. Check bills and payment instructions on the provider’s official site; never pay through an unexpected message link."
+      ],
+      "hi": [
+        "बिजली और पानी की सेवाएँ",
+        "सरकारी सार्वजनिक उपयोगिता निर्देशिका से अपने राज्य या स्थानीय प्रदाता को खोजें। भुगतान के निर्देश उसके आधिकारिक पोर्टल पर देखें।"
+      ],
+      "ml": [
+        "വൈദ്യുതി, വെള്ളം സേവനങ്ങൾ",
+        "പൊതു സേവന ഡയറക്ടറിയിൽ നിങ്ങളുടെ സംസ്ഥാനത്തെ സേവനദാതാവിനെ കണ്ടെത്തുക. ബില്ലും പണമടയ്ക്കാനുള്ള നിർദ്ദേശങ്ങളും ഔദ്യോഗിക സൈറ്റിൽ പരിശോധിക്കുക."
+      ],
+      "ta": [
+        "மின்சாரம் மற்றும் குடிநீர் சேவைகள்",
+        "பொது பயன்பாட்டு சேவை பட்டியலில் உங்கள் மாநில சேவை வழங்குநரைத் தேடுங்கள். கட்டண விவரங்களை அதன் அதிகாரப்பூர்வ தளத்தில் சரிபார்க்கவும்."
+      ]
+    }
+  },
+  {
+    "id": "scholarship",
+    "source": "National Scholarship Portal",
+    "url": "https://scholarships.gov.in/All-Scholarships",
+    "jurisdiction": "India",
+    "source_checked": "2026-12-08",
+    "translation_review": "draft; native-speaker review pending",
+    "keywords": [
+      "scholarship",
+      "student scholarship",
+      "छात्रवृत्ति",
+      "സ്കോളർഷിപ്പ്",
+      "உதவித்தொகை"
+    ],
+    "answers": {
+      "en": [
+        "Find scholarships",
+        "Explore schemes on the National Scholarship Portal. Check eligibility, documents, registration requirements and deadlines on the individual scheme page. Do not assume applications are currently open."
+      ],
+      "hi": [
+        "छात्रवृत्ति खोजें",
+        "राष्ट्रीय छात्रवृत्ति पोर्टल पर योजनाएँ देखें। संबंधित योजना की पात्रता, दस्तावेज़, पंजीकरण और अंतिम तारीख जाँचें।"
+      ],
+      "ml": [
+        "സ്കോളർഷിപ്പ് കണ്ടെത്തുക",
+        "ദേശീയ സ്കോളർഷിപ്പ് പോർട്ടലിൽ പദ്ധതികൾ നോക്കുക. യോഗ്യത, രേഖകൾ, രജിസ്ട്രേഷൻ, അവസാന തീയതി എന്നിവ ബന്ധപ്പെട്ട പദ്ധതി പേജിൽ പരിശോധിക്കുക."
+      ],
+      "ta": [
+        "உதவித்தொகை தேடுங்கள்",
+        "தேசிய உதவித்தொகை இணையதளத்தில் திட்டங்களைப் பாருங்கள். தகுதி, ஆவணங்கள், பதிவு மற்றும் கடைசி தேதியைத் திட்டப் பக்கத்தில் சரிபார்க்கவும்."
+      ]
+    }
+  }
+]
