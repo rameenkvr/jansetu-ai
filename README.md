@@ -1,6 +1,16 @@
-# JanSetu AI — v1.0.0 local release candidate
+# JanSetu AI
+
+**v1.0.0 · Local release candidate**
+
+[![Tests](https://github.com/rameenkvr/jansetu-ai/actions/workflows/test.yml/badge.svg)](https://github.com/rameenkvr/jansetu-ai/actions/workflows/test.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+[Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Public launch checklist](docs/PUBLIC-LAUNCH.md) · [Report an issue](https://github.com/rameenkvr/jansetu-ai/issues)
 
 **Technology that brings everyone closer.** An independent, multilingual everyday-service assistant designed for ordinary users and older adults. Maintained by Rameen KV with AI-assisted development. Not affiliated with any government or service provider.
+
+## Why JanSetu?
+
+Language barriers and complicated online procedures can prevent people from independently accessing essential services. JanSetu combines a source-linked guide library, accessibility-first navigation, document text extraction and optional local AI to help users understand information in their preferred language. It is designed for everyday users, older adults and people with limited digital experience.
 
 ## Quick start (Windows)
 
@@ -85,6 +95,6 @@ Not deployed. GitHub Pages alone cannot run the Python backend. Before any publi
 - `backend/documents.py` — local OCR, PDF and literal highlights
 - `knowledge_base/services.json` — multilingual guide corpus
 - `tests/` — automated tests
-- `.github/workflows/test.yml` — CI configuration (not run on GitHub yet)
+- `.github/workflows/test.yml` — CI configuration; see the workflow badge for current status
 
 This is a local release candidate, not a certified or production-ready public service. Model integration is implemented but real inference and regional-language accuracy still require evaluation. Advanced reminders, family accounts, and offline guide downloads remain future work.
